@@ -8,6 +8,12 @@
 
 ## P7. Maximum Average Subarray I (LC 643)
 
-**Technique:** Keep a running sum for a fixed-size window. After each slide, divide the sum by `k` and track the maximum average. Since every window has the same length, tracking the maximum sum would also identify the maximum average.
+**Technique:** Track the maximum sum among all fixed-size windows, then divide that sum by `k` to get the maximum average.
 
 [Solution](maximum-average-subarray-i.py)
+
+## P8. Maximum Number of Vowels in a Substring (LC 1456)
+
+**Technique:** Count vowels in the first window. For each slide, subtract the outgoing character if it is a vowel, add the incoming character if it is a vowel, and track the largest vowel count.
+
+[Solution](maximum-number-of-vowels-in-substring.py)
