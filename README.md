@@ -9,7 +9,7 @@ We are starting with arrays and learning the common patterns used to solve array
 ### Syllabus and progress
 
 | Pattern | Problems | Status |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | [Two Pointers](array/two-pointers/) | 1–5 | In progress: 4 solutions recorded |
 | [Fixed Sliding Window](array/fixed-sliding-window/) | 6–9 | In progress: 3 solutions recorded |
 | [Variable Sliding Window](array/variable-sliding-window/) | 10–13 | Upcoming |
@@ -87,16 +87,17 @@ We are starting with arrays and learning the common patterns used to solve array
 
 Plan for about four problems per day. The final day has two problems; use the extra time for review. Revisit solutions after solving them and explain the pattern and complexity in your own words.
 
-| Day | Problems | Focus |
-| --- | --- | --- |
-| 1 | 1–4 | Two pointers: converging pointers and in-place updates |
-| 2 | 5–8 | Two pointers and fixed-size windows |
-| 3 | 9–12 | Fixed windows and variable-window constraints |
-| 4 | 13–16 | Variable windows and prefix sums |
-| 5 | 17–20 | Prefix-sum counting and frequency maps |
-| 6 | 21–24 | Frequency maps and Kadane's algorithm |
-| 7 | 25–28 | Sorting, intervals, and binary search basics |
-| 8 | 29–32 | Rotated-array search and monotonic stacks |
-| 9 | 33–34 | Monotonic stacks; review all patterns and revisit difficult problems |
+| Date | Day | Problems | Focus |
+| --- | --- | --- | --- |
+| Dec 13, 2026 | 1 | 1–4 | Two pointers: converging pointers and in-place updates |
+| Dec 14, 2026 | 2 | 5–8 | Two pointers and fixed-size windows |
+| Dec 15, 2026 | 3 | 9–12 | Fixed windows and variable-window constraints |
+| Dec 16, 2026 | 4 | 13–16 | Variable windows and prefix sums |
+| Dec 17, 2026 | 5 | 17–20 | Prefix-sum counting and frequency maps |
+| Dec 18, 2026 | 6 | 21–24 | Frequency maps and Kadane's algorithm |
+| Dec 19, 2026 | 7 | 25–28 | Sorting, intervals, and binary search basics |
+| Dec 20, 2026 | 8 | 29–32 | Rotated-array search and monotonic stacks |
+| Dec 21, 2026 | 9 | 33–34 | Monotonic stacks; review all patterns and revisit difficult problems |
 
 **Daily routine:** Learn or review the pattern, solve the day's problems, save the code in its pattern folder, and summarize the key technique in that folder's README. If a day is busy, split its work across more days and keep the problem order.
+
