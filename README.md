@@ -4,14 +4,14 @@ A study repository for learning data structures and algorithms through problem s
 
 ## Roadmap: Arrays (34 problems)
 
-We are starting with arrays and learning the common patterns used to solve array and string problems. The order builds from pointer-based traversal to window techniques, prefix sums, hashing, optimization, sorting, searching, and stacks.
+We are starting with arrays and learning common patterns used to solve array and string problems. The sequence moves from pointer-based traversal to sliding windows, prefix sums, hashing, optimization, sorting, searching, and stacks.
 
 ### Syllabus and progress
 
 | Pattern | Problems | Status |
-| --- | --- | --- | --- |
-| [Two Pointers](array/two-pointers/) | 1–5 | In progress: 4 solutions recorded |
-| [Fixed Sliding Window](array/fixed-sliding-window/) | 6–9 | In progress: 3 solutions recorded |
+| --- | --- | --- |
+| [Two Pointers](array/two-pointers/) | 1–5 | 4 of 5 solved |
+| [Fixed Sliding Window](array/fixed-sliding-window/) | 6–9 | 3 of 4 solved |
 | [Variable Sliding Window](array/variable-sliding-window/) | 10–13 | Upcoming |
 | [Prefix Sum](array/prefix-sum/) | 14–17 | Upcoming |
 | [Hashing / Frequency Map](array/hashing-frequency-map/) | 18–22 | Upcoming |
@@ -83,21 +83,19 @@ We are starting with arrays and learning the common patterns used to solve array
 33. Next Greater Element I (LC 496)
 34. Largest Rectangle in Histogram (LC 84)
 
-## 9-day study timetable
+## Study timetable
 
-Plan for about four problems per day. The final day has two problems; use the extra time for review. Revisit solutions after solving them and explain the pattern and complexity in your own words.
+Dates reflect recorded progress: problems 1–4 and 6–8 are marked solved on December 13, 2026. Problem 5 remains unsolved. Each later study date targets about four problems; adjust the dates as needed if a session takes longer.
 
-| Date | Day | Problems | Focus |
-| --- | --- | --- | --- |
-| Dec 13, 2026 | 1 | 1–4 | Two pointers: converging pointers and in-place updates |
-| Dec 14, 2026 | 2 | 5–8 | Two pointers and fixed-size windows |
-| Dec 15, 2026 | 3 | 9–12 | Fixed windows and variable-window constraints |
-| Dec 16, 2026 | 4 | 13–16 | Variable windows and prefix sums |
-| Dec 17, 2026 | 5 | 17–20 | Prefix-sum counting and frequency maps |
-| Dec 18, 2026 | 6 | 21–24 | Frequency maps and Kadane's algorithm |
-| Dec 19, 2026 | 7 | 25–28 | Sorting, intervals, and binary search basics |
-| Dec 20, 2026 | 8 | 29–32 | Rotated-array search and monotonic stacks |
-| Dec 21, 2026 | 9 | 33–34 | Monotonic stacks; review all patterns and revisit difficult problems |
+| Date | Problems | Focus |
+| --- | --- | --- |
+| Dec 13, 2026 | 1–4, 6–8 — **Solved** | Two pointers and fixed-size sliding windows |
+| Dec 14, 2026 | 5, 9–11 | Finish two pointers and fixed windows; start variable windows |
+| Dec 15, 2026 | 12–15 | Finish variable windows; start prefix sums |
+| Dec 16, 2026 | 16–19 | Finish prefix sums; start hashing and frequency maps |
+| Dec 17, 2026 | 20–23 | Finish hashing; start Kadane's algorithm |
+| Dec 18, 2026 | 24–27 | Finish Kadane's algorithm; sorting and intervals |
+| Dec 19, 2026 | 28–31 | Binary search patterns |
+| Dec 20, 2026 | 32–34 | Monotonic stack; review all patterns and revisit difficult problems |
 
-**Daily routine:** Learn or review the pattern, solve the day's problems, save the code in its pattern folder, and summarize the key technique in that folder's README. If a day is busy, split its work across more days and keep the problem order.
-
+**Daily routine:** Review the pattern, solve the day's problems, save each solution in its pattern folder, and describe the technique in that folder's README. Move remaining problems forward if a session takes longer.
