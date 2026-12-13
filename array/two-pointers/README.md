@@ -11,3 +11,9 @@
 **Technique:** Start one pointer at each end, swap the values, and move both pointers inward until they meet.
 
 [Solution](reverse-array.py)
+
+## P3. Remove Duplicates from Sorted Array (LC 26)
+
+**Technique:** Use `left` as the index of the last unique value and `right` to scan ahead. When `right` finds a new value, advance `left` and copy that value into the next unique position. The first `left + 1` elements are the unique values.
+
+[Solution](remove-duplicates-from-sorted-array.py)
