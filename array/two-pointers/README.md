@@ -17,3 +17,9 @@
 **Technique:** Use `left` as the index of the last unique value and `right` to scan ahead. When `right` finds a new value, advance `left` and copy that value into the next unique position. The first `left + 1` elements are the unique values.
 
 [Solution](remove-duplicates-from-sorted-array.py)
+
+## P4. Move Zeroes (LC 283)
+
+**Technique:** Use `right` to scan the array and `left` to track the next position for a nonzero value. Swap each nonzero value into that position; this moves all zeroes to the end while preserving nonzero order.
+
+[Solution](move-zeroes.py)
